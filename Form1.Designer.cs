@@ -41,14 +41,14 @@
             this.picCanvas.BackColor = System.Drawing.Color.Silver;
             this.picCanvas.Location = new System.Drawing.Point(12, 23);
             this.picCanvas.Name = "picCanvas";
-            this.picCanvas.Size = new System.Drawing.Size(631, 238);
+            this.picCanvas.Size = new System.Drawing.Size(776, 303);
             this.picCanvas.TabIndex = 0;
             this.picCanvas.TabStop = false;
             this.picCanvas.Paint += new System.Windows.Forms.PaintEventHandler(this.picCanvas_Paint);
             // 
             // startButton
             // 
-            this.startButton.Location = new System.Drawing.Point(259, 307);
+            this.startButton.Location = new System.Drawing.Point(255, 342);
             this.startButton.Name = "startButton";
             this.startButton.Size = new System.Drawing.Size(125, 50);
             this.startButton.TabIndex = 1;
@@ -60,7 +60,7 @@
             // 
             this.txtScore.AutoSize = true;
             this.txtScore.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtScore.Location = new System.Drawing.Point(285, 364);
+            this.txtScore.Location = new System.Drawing.Point(441, 347);
             this.txtScore.Name = "txtScore";
             this.txtScore.Size = new System.Drawing.Size(135, 32);
             this.txtScore.TabIndex = 2;
