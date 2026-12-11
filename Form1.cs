@@ -294,6 +294,32 @@ namespace SnakeGame
             }
         }
 
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            gameTimer.Stop();
+
+            DialogResult result = MessageBox.Show(
+                "Return to Main Menu?",
+                "Main Menu",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (result == DialogResult.Yes)
+            {
+                WelcomeForm menu = new WelcomeForm();
+                menu.Show();
+                this.Close();
+            }
+            else
+            {
+                if (!gameOver && !isPaused)
+                {
+                    gameTimer.Start();
+                }
+            }
+        }
+
         // Draw Snake, Food, Grid and Eyes
         private void picCanvas_Paint(object sender, PaintEventArgs e)
         {
